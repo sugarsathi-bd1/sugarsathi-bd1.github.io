@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="bn" translate="no">
+<head>
+<meta charset="utf-8">
+<meta name="google" content="notranslate">
+<meta name="description" content="ডায়াবেটিস রোগীদের জন্য ফ্রি বাংলা সুগার ডায়েরি: সুগার, ওষুধ ও হাঁটার হিসাব, বাংলা খাবারের গাইড ও জরুরি করণীয়।">
+<link rel="canonical" href="https://sugarsathi-bd1.github.io/">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#16805a">
+<meta property="og:title" content="সুগার সাথী | Sugar Sathi">
+<meta property="og:description" content="ফ্রি বাংলা সুগার ডায়েরি: সুগার, ওষুধ, হাঁটা ও খাবারের গাইড।">
+<meta property="og:image" content="https://sugarsathi-bd1.github.io/icon-512.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"সুগার সাথী","alternateName":["Sugar Sathi"],"url":"https://sugarsathi-bd1.github.io/"}</script>
+
+<title>সুগার সাথী | Sugar Sathi – ফ্রি বাংলা ডায়াবেটিস ডায়েরি</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;600;700&display=swap">
+<style>
+:root{--bg:#f3f6f4;--card:#fff;--tx:#18241f;--mut:#5d6b65;--pri:#16805a;--onpri:#fff;--g:#1f9d55;--y:#d99a00;--r:#d33b3b;--line:#dfe6e2;--gbg:#e3f5ea;--ybg:#fdf3d6;--rbg:#fbe4e4;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:calc(76px + env(safe-area-inset-bottom,0px));color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101714;--card:#1a2420;--tx:#eaf2ee;--mut:#9fb0a8;--pri:#3dbf8a;--onpri:#06241a;--line:#2b3a34;--gbg:#173326;--ybg:#3a3012;--rbg:#3e1c1c;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#101714;--card:#1a2420;--tx:#eaf2ee;--mut:#9fb0a8;--pri:#3dbf8a;--onpri:#06241a;--line:#2b3a34;--gbg:#173326;--ybg:#3a3012;--rbg:#3e1c1c;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:"Noto Sans Bengali","Kalpurush","Nirmala UI",system-ui,sans-serif;font-size:18px;line-height:1.5}
+header{padding:14px 16px 4px}
+h1{font-size:22px;margin:0}
+.sub{color:var(--mut);font-size:15px}
+main{padding:8px 14px;max-width:560px;margin:0 auto}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin:12px 0}
+.card h2{font-size:19px;margin:0 0 8px}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+button{font:inherit;border:0;border-radius:14px;padding:14px 16px;min-height:52px;background:var(--line);color:var(--tx);cursor:pointer}
+button.p{background:var(--pri);color:var(--onpri);font-weight:700}
+button.on{background:var(--pri);color:var(--onpri)}
+.big{width:100%;font-size:20px}
+input,select{font:inherit;width:100%;padding:14px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--tx);min-height:54px}
+input.num{font-size:30px;text-align:center;font-weight:700}
+.chip{display:inline-block;border-radius:999px;padding:2px 12px;font-size:15px;font-weight:600}
+.g{background:var(--gbg);color:var(--g)}.y{background:var(--ybg);color:var(--y)}.r{background:var(--rbg);color:var(--r)}
+.bar{height:14px;border-radius:9px;background:var(--line);overflow:hidden;margin:8px 0}
+.bar i{display:block;height:100%;background:var(--pri)}
+.alert{border-radius:14px;padding:12px;margin:10px 0;font-weight:600}
+.small{font-size:14px;color:var(--mut)}
+.val{font-size:40px;font-weight:700}
+nav{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);display:flex;padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px))}
+nav button{flex:1;background:none;padding:6px 2px;min-height:56px;font-size:14px;border-radius:12px}
+nav button.on{background:var(--gbg);color:var(--pri);font-weight:700}
+nav b{display:block;font-size:22px}
+.dot{width:14px;height:14px;border-radius:50%;display:inline-block;margin-right:8px}
+.f{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line)}
+.f:first-child{border-top:0}
+input::placeholder{color:var(--mut);opacity:.45;font-weight:400}
+textarea{width:100%;min-height:200px;font:inherit;font-size:15px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--tx);padding:10px}
+label{display:block;margin:10px 0 4px;font-weight:600}
+</style>
+</head>
+<body>
+<header><h1><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true" style="vertical-align:-6px;margin-right:6px"><rect width="32" height="32" rx="7" fill="#16805a"/><path d="M16 5 L9.6 15.5 A7 7 0 1 0 22.4 15.5 Z" fill="#fff"/><circle cx="13.3" cy="20.2" r="1.7" fill="#16805a"/></svg>সুগার সাথী</h1><div class="sub" id="dt"></div></header>
+<main id="m"></main>
+<nav id="nv"></nav>
+<script>
+var KEY='ammu_sugar_v1';
+var DEF={unit:'mmol',walk:30,fast:7.2,post:10};
+var S={readings:[],days:{},set:Object.assign({},DEF),tab:'today',type:'fast',msg:'',rep:false,clr:false};
+try{var raw=localStorage.getItem(KEY);if(raw){var o=JSON.parse(raw);S.readings=o.readings||[];S.days=o.days||{};S.set=Object.assign({},DEF,o.set||{});}}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify({readings:S.readings,days:S.days,set:S.set}));}catch(e){}}
+function bn(s){return String(s).replace(/\d/g,function(d){return '০১২৩৪৫৬৭৮৯'[d];});}
+function dk(d){d=d||new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}
+function day(k){return S.days[k]||{med:false,walk:0};}
+function wday(k){if(!S.days[k])S.days[k]={med:false,walk:0};return S.days[k];}
+var TL={fast:'খালি পেটে',post:'খাওয়ার ২ ঘণ্টা পরে',other:'অন্য সময়'};
+var MG=function(){return S.set.unit==='mg';};
+function fmt(v){return MG()?bn(Math.round(v*18)):bn(v.toFixed(1));}
+function ul(){return MG()?'mg/dL':'mmol/L';}
+function st(v,t){
+ if(v<3.9)return{c:'r',m:'অনেক কম',a:'সুগার খুব কম। এখনই বাড়ির কাউকে জানান এবং ডাক্তারের নির্দেশমতো ব্যবস্থা নিন। খারাপ লাগলে জরুরি সেবা নিন।'};
+ if(v>16.7)return{c:'r',m:'অনেক বেশি',a:'সুগার অনেক বেশি। আজই ডাক্তার বা চিকিৎসা কেন্দ্রে যোগাযোগ করুন।'};
+ var lim=t==='fast'?S.set.fast:S.set.post;
+ if(v<=lim)return{c:'g',m:'লক্ষ্যের মধ্যে'};
+ return{c:'y',m:'লক্ষ্যের চেয়ে একটু বেশি'};
+}
+function tm(t){var d=new Date(t);return bn(d.getHours()%12||12)+':'+bn(String(d.getMinutes()).padStart(2,'0'))+(d.getHours()<12?' সকাল':' বিকাল');}
+var FOODS=[
+['ভাত','y','আধা থেকে ১ কাপ রান্না ভাত (পরিমাণ ডাক্তারের সাথে ঠিক করুন)','থালার অর্ধেক সবজি রাখুন, ভাত কম।'],
+['আটার রুটি','y','মাঝারি ২টি পর্যন্ত সাধারণত','ভাতের সাথে একসাথে বেশি নয়।'],
+['মুড়ি / চিড়া','y','১ মুঠো','আলাদা করে বেশি খেলে সুগার বাড়তে পারে। ডিম বা বাদামের সাথে খাওয়া ভালো।'],
+['শাক ও সবজি (লাউ, পটল, ঢেঁড়স, করলা, লালশাক)','g','পেট ভরে খেতে পারেন, তেল কম','আঁশ আছে, সুগার ধীরে বাড়ে।'],
+['মাছ','g','১ টুকরা (ছোট মাছ হলে ৩-৪টি)','ভাজার চেয়ে ঝোল ভালো।'],
+['ডিম','g','১টি','সেদ্ধ বা অল্প তেলে।'],
+['মুরগি / মাংস','g','১ টুকরা','চর্বি ও বেশি তেল বাদ দিন।'],
+['ডাল','y','আধা কাপ','ডালে কার্ব আছে, ভাত কমিয়ে খান।'],
+['আলু','y','১টি ছোট','ভর্তা বা ভাজা বেশি নয়।'],
+['পেয়ারা, জাম, আপেল','g','১টি ছোট বা অল্প','খোসাসহ হলে ভালো।'],
+['আম, কলা, লিচু, কাঁঠাল','y','১-২ টুকরা, একসাথে বেশি নয়','খুব মিষ্টি ফল, ছোট অংশে।'],
+['খেজুর (ইফতারে)','y','১-২টি','একসাথে বেশি খাবেন না।'],
+['বাদাম','g','এক মুঠো','লবণ ছাড়া ভালো।'],
+['শসা, টমেটো, গাজর (সালাদ)','g','১ বাটি','খাবারের আগে খেলে পেট ভরে, ভাত কম লাগে।'],
+['শিম, বরবটি, ঝিঙে, চিচিঙ্গা, কুমড়া, কাঁচা পেঁপে','g','পেট ভরে, তেল কম','কম কার্ব, আঁশে ভরা।'],
+['ছোট মাছ (মলা, ঢেলা, পুঁটি), ইলিশ, রুই, শিং','g','১ টুকরা বা ৩-৪টি ছোট মাছ','ঝোল বা ভাপা ভালো, ভাজা কম।'],
+['চিংড়ি','g','৪-৫টি মাঝারি','তেল কম দিয়ে রান্না করুন।'],
+['টক দই (চিনি ছাড়া)','g','আধা কাপ','মিষ্টি দই এড়ান।'],
+['লেবু পানি (চিনি ছাড়া)','g','১ গ্লাস','চিনি বা গুড় মেশাবেন না।'],
+['খিচুড়ি','y','আধা থেকে ১ কাপ','সবজি ও ডিমসহ ভালো, ভাতের মতোই পরিমাণ মেপে।'],
+['পান্তা ভাত','y','ভাতের মতোই আধা-১ কাপ','ভাতের পরিমাণ একই ধরুন, বাড়তি নয়।'],
+['লাল আটা বা লাল চালের ভাত-রুটি','y','সাদার মতোই পরিমাণ','আঁশ বেশি, কিন্তু পরিমাণ মেপে খান।'],
+['পাউরুটি, সাদা বিস্কুট','y','১-২ স্লাইস','মিষ্টি বিস্কুট ও কেক এড়ান।'],
+['ছোলা (সেদ্ধ বা ভুনা), মসুর, মুগ ডাল','y','আধা কাপ','প্রোটিন ভালো, কার্বও আছে।'],
+['মিষ্টি কুমড়া, মিষ্টি আলু, কচু','y','১ টুকরা (ছোট)','শ্বেতসার বেশি, ভাতের সাথে বেশি নয়।'],
+['কমলা, মাল্টা, আঙুর, আনারস','y','১টি ছোট বা ৫-৬টি আঙুর','জুস নয়, আস্ত ফল।'],
+['তরমুজ, বাঙ্গি, পাকা পেঁপে','y','১ টুকরা (ছোট)','একসাথে বেশি নয়।'],
+['ডাবের পানি','y','আধা-১ গ্লাস','প্রাকৃতিক চিনি আছে, বেশি নয়।'],
+['দুধ (চিনি ছাড়া)','y','১ গ্লাস','মিষ্টি দুধ-চা এড়ান।'],
+['হালিম','y','ছোট আধা বাটি','ডাল-গম-মাংসে ভরা, কার্ব আছে।'],
+['চিনি ছাড়া চা','g','১ কাপ','দুধ কম।'],
+['মিষ্টি, রসগোল্লা, পায়েস, সেমাই','r','এড়িয়ে চলা ভালো','ডাক্তার অনুমতি দিলে খুব অল্প, বিশেষ দিনে।'],
+['চিনি, গুড়, মধু','r','এড়িয়ে চলুন','গুড়-মধুও সুগার বাড়ায়।'],
+['কোমল পানীয়, ফলের জুস, শরবত','r','এড়িয়ে চলুন','তরল চিনি, খুব দ্রুত সুগার বাড়ে।'],
+['পরোটা, বিরিয়ানি, ভাজাপোড়া','r','কম খান','ময়দা ও তেলে সুগার ও ওজন দুই-ই বাড়ে।'],
+['পিঠা (পুলি, ভাপা, চিতই, পাটিসাপটা)','r','এড়ান, বিশেষ দিনে ১ টুকরা','চালের গুঁড়া, গুড় বা চিনি থাকে।'],
+['জিলাপি, বোরহানি, লাচ্ছি, মিষ্টি দই','r','এড়িয়ে চলুন','চিনির রসে ডোবানো, সুগার দ্রুত বাড়ে।'],
+['ইফতারি: পেঁয়াজু, বেগুনি, আলুর চপ, হালুয়া','r','খুব কম, ডাক্তার অনুমতি দিলে ১টি','ভাজা ও ময়দা-বেসন।'],
+['সিঙ্গারা, সমুচা, ফুচকা, চটপটি','r','কম খান','তেল ও ময়দা বেশি।'],
+['নুডলস, কেক, চকলেট, আইসক্রিম','r','এড়িয়ে চলুন','চিনি ও ময়দা।'],
+['নাড়ু, মোয়া, চিড়া-দই-গুড়','r','এড়ান','গুড় বা চিনি বেশি।'],
+['ঘি, ডালডা, মাখন, অতিরিক্ত তেল','r','অল্প','হৃদরোগের ঝুঁকি বাড়ায়।']
+];
+var CC={g:'var(--g)',y:'var(--y)',r:'var(--r)'};
+function vToday(){
+ var k=dk(),d=day(k),rs=S.readings.filter(function(r){return r.d===k;}).sort(function(a,b){return b.t-a.t;});
+ var done=(rs.length?1:0)+(d.med?1:0)+(d.walk>=S.set.walk?1:0);
+ var h='<div class="card"><h2>আজকের কাজ: '+bn(done)+'/৩</h2><div class="bar"><i style="width:'+(done/3*100)+'%"></i></div><div class="small">সুগার মাপা · ওষুধ খাওয়া · হাঁটা</div></div>';
+ h+='<div class="card"><h2>🩸 সুগার লিখুন</h2><div class="row">';
+ ['fast','post','other'].forEach(function(t){h+='<button class="'+(S.type===t?'on':'')+'" onclick="setT(\''+t+'\')">'+TL[t]+'</button>';});
+ h+='</div><label for="sv">মাপ ('+ul()+')</label><input class="num" id="sv" type="number" inputmode="decimal" step="0.1" placeholder="'+(MG()?'১২০':'৬.৫')+'">';
+ if(S.msg)h+='<div class="alert r">'+S.msg+'</div>';
+ h+='<button class="p big" style="margin-top:10px" onclick="addR()">সংরক্ষণ করুন</button></div>';
+ if(rs.length){
+  h+='<div class="card"><h2>আজকের সুগার</h2>';
+  rs.forEach(function(r,i){var s=st(r.v,r.type);
+   h+='<div class="f"><div style="flex:1"><span class="val" style="font-size:'+(i?26:40)+'px">'+fmt(r.v)+'</span> <span class="small">'+ul()+'</span><div class="small">'+TL[r.type]+' · '+tm(r.t)+'</div></div><span class="chip '+s.c+'">'+s.m+'</span></div>';
+   if(s.a&&i===0)h+='<div class="alert r">'+s.a+'</div>';});
+  h+='</div>';
+ }
+ h+='<div class="card"><h2>💊 ওষুধ</h2><button class="big '+(d.med?'p':'')+'" onclick="tmed()">'+(d.med?'✅ আজকের ওষুধ খেয়েছি':'ওষুধ খেয়েছি?')+'</button></div>';
+ var w=d.walk,gl=S.set.walk;
+ h+='<div class="card"><h2>🚶 আজ হেঁটেছি: '+bn(w)+' / '+bn(gl)+' মিনিট</h2><div class="bar"><i style="width:'+Math.min(100,w/gl*100)+'%"></i></div><div class="row"><button onclick="wk(-5)">−৫</button><button class="p" onclick="wk(5)">+৫ মিনিট</button><button class="p" onclick="wk(10)">+১০ মিনিট</button></div>'+(w>=gl?'<div class="alert g" style="margin-top:10px">মাশাআল্লাহ, আজকের হাঁটা পূর্ণ! 🎉</div>':'')+'</div>';
+ h+='<div class="small" style="padding:6px 4px">এটি ডাক্তারের বিকল্প নয়। লক্ষ্য ও ওষুধ ডাক্তারের পরামর্শমতো ঠিক করুন।</div>';
+ return h;
+}
+function vHist(){
+ var h='<div class="card"><h2>গত ১৪ দিন</h2>';
+ var any=false;
+ for(var i=0;i<14;i++){var dt=new Date();dt.setDate(dt.getDate()-i);var k=dk(dt);
+  var rs=S.readings.filter(function(r){return r.d===k;}).sort(function(a,b){return a.t-b.t;});var d=day(k);
+  if(!rs.length&&!d.med&&!d.walk)continue;any=true;
+  h+='<div class="f"><div style="flex:1"><b>'+(i?bn(dt.getDate())+'/'+bn(dt.getMonth()+1):'আজ')+'</b><div class="small">হাঁটা '+bn(d.walk)+' মিনিট · ওষুধ '+(d.med?'✅':'—')+'</div><div>';
+  rs.forEach(function(r){var s=st(r.v,r.type);h+='<span class="chip '+s.c+'" style="margin:3px 4px 0 0">'+fmt(r.v)+' <span style="font-weight:400">('+TL[r.type].split(' ')[0]+')</span></span>';});
+  h+='</div></div></div>';}
+ if(!any)h+='<div class="small">এখনো কোনো রেকর্ড নেই। "আজ" ট্যাবে সুগার লিখুন।</div>';
+ h+='</div><button class="big" onclick="S.rep=!S.rep;R()">📄 ডাক্তারের জন্য রিপোর্ট</button>';
+ if(S.rep)h+='<div class="card"><div class="small">নিচের লেখা কপি করে মেসেজে পাঠাতে পারেন:</div><textarea readonly onclick="this.select()">'+report()+'</textarea></div>';
+ return h;
+}
+function report(){
+ var l=['সুগার রিপোর্ট (গত ৭ দিন), একক: '+ul()];
+ for(var i=6;i>=0;i--){var dt=new Date();dt.setDate(dt.getDate()-i);var k=dk(dt);
+  var rs=S.readings.filter(function(r){return r.d===k;}).sort(function(a,b){return a.t-b.t;});
+  l.push(bn(dt.getDate())+'/'+bn(dt.getMonth()+1)+': '+(rs.length?rs.map(function(r){return fmt(r.v)+' ('+TL[r.type]+')';}).join(', '):'রেকর্ড নেই')+' | হাঁটা '+bn(day(k).walk)+' মিনিট');}
+ var f=S.readings.filter(function(r){return r.type==='fast'&&(Date.now()-r.t)<7*864e5;});
+ if(f.length)l.push('খালি পেটে গড়: '+fmt(f.reduce(function(a,r){return a+r.v;},0)/f.length));
+ return l.join('\n');
+}
+function vFood(){
+ return '<div class="card"><h2>🍚 খাবারের গাইড</h2><div class="row" style="margin-bottom:8px"><span class="chip g">সবুজ: ভালো</span><span class="chip y">হলুদ: মেপে খান</span><span class="chip r">লাল: এড়ান</span></div><input id="fq" placeholder="খুঁজুন: ভাত, আম, মিষ্টি…" oninput="fillFood()"><div class="small" style="margin-top:6px">সাধারণ নির্দেশনা, আনুমানিক। প্রত্যেক রোগীর জন্য আলাদা, তাই ডাক্তার বা ডায়েটিশিয়ানের সাথে মিলিয়ে নিন।</div></div><div class="card" id="fl"></div>';
+}
+function fillFood(){
+ var q=(document.getElementById('fq')||{value:''}).value.trim();var h='';
+ FOODS.forEach(function(f){if(q&&f[0].indexOf(q)<0)return;
+  h+='<div class="f"><span class="dot" style="background:'+CC[f[1]]+';margin-top:9px;flex:none"></span><div><b>'+f[0]+'</b><div>'+f[2]+'</div><div class="small">'+f[3]+'</div></div></div>';});
+ document.getElementById('fl').innerHTML=h||'<div class="small">কিছু পাওয়া যায়নি।</div>';
+}
+function vSet(){
+ var u=MG();
+ function cv(x){return u?Math.round(x*18):x;}
+ var h='<div class="card"><h2>⚙️ সেটিং</h2><label>সুগারের একক (গ্লুকোমিটারে যা লেখা)</label><select onchange="S.set.unit=this.value;save();R()"><option value="mmol"'+(u?'':' selected')+'>mmol/L</option><option value="mg"'+(u?' selected':'')+'>mg/dL</option></select>';
+ h+='<label>খালি পেটে সর্বোচ্চ লক্ষ্য ('+ul()+')</label><input type="number" inputmode="decimal" value="'+cv(S.set.fast)+'" onchange="sl(\'fast\',this.value)">';
+ h+='<label>খাওয়ার ২ ঘণ্টা পরে সর্বোচ্চ লক্ষ্য ('+ul()+')</label><input type="number" inputmode="decimal" value="'+cv(S.set.post)+'" onchange="sl(\'post\',this.value)">';
+ h+='<label>দৈনিক হাঁটার লক্ষ্য (মিনিট)</label><input type="number" inputmode="numeric" value="'+S.set.walk+'" onchange="S.set.walk=Math.max(1,parseInt(this.value)||30);save()">';
+ h+='<div class="small" style="margin-top:8px">এগুলো সাধারণ ডিফল্ট। ডাক্তার যে লক্ষ্য দিয়েছেন সেটাই বসান।</div></div>';
+ h+=fontCard()+backupCard();
+ h+='<div class="card"><h2>ডেটা</h2><div class="small">সব তথ্য শুধু এই ফোনের ব্রাউজারে থাকে, কোথাও পাঠানো হয় না। ব্রাউজারের ডেটা মুছলে হারিয়ে যাবে।</div><button class="big" style="margin-top:10px" onclick="clr()">'+(S.clr?'নিশ্চিত? আবার চাপুন, সব মুছে যাবে':'সব রেকর্ড মুছুন')+'</button></div>';
+ return h;
+}
+function setFs(x){S.set.fs=x;save();R();}
+function fontCard(){var f=S.set.fs||1;var o=[[1,'সাধারণ'],[1.2,'বড়'],[1.4,'আরও বড়']];return '<div class="card"><h2>🔤 লেখার আকার</h2><div class="row">'+o.map(function(x){return '<button class="'+(f===x[0]?'on':'')+'" onclick="setFs('+x[0]+')">'+x[1]+'</button>';}).join('')+'</div></div>';}
+function mkBk(){S.bk=JSON.stringify({v:1,readings:S.readings,days:S.days,set:S.set});R();}
+function cpBk(){var t=document.getElementById('bkt'),m=document.getElementById('bm');t.select();var ok=false;try{ok=document.execCommand('copy');}catch(e){}m.textContent=ok?'কপি হয়েছে। এখন নিজেকে মেসেজ বা নোটে পেস্ট করে রাখুন।':'লেখাটা চেপে ধরে কপি করুন।';}
+function doRst(){var rv=document.getElementById('rst').value.trim();if(!rv){S.rm={ok:false,t:'ঘরটা খালি। আগে ব্যাকআপের লেখা পেস্ট করুন।'};R();return;}try{var o=JSON.parse(rv);if(!o||!Array.isArray(o.readings)||typeof o.days!=='object'||!o.days)throw 0;S.readings=o.readings;S.days=o.days;S.set=Object.assign({},DEF,o.set||{});save();S.rm={ok:true,t:'ব্যাকআপ ফেরত এসেছে ✅'};}catch(e){S.rm={ok:false,t:'ব্যাকআপের লেখাটা ঠিক নেই। পুরোটা কপি করে পেস্ট করুন।'};}R();}
+function backupCard(){return '<div class="card"><h2>💾 ব্যাকআপ</h2><div class="small">ডেটা হারানোর ভয় কমাতে সপ্তাহে একবার ব্যাকআপ নিয়ে নিজের মেসেজ বা নোটে রেখে দিন।</div><button class="big p" style="margin:10px 0" onclick="mkBk()">ব্যাকআপ তৈরি করুন</button>'+(S.bk?'<textarea id="bkt" readonly style="min-height:90px" onclick="this.select()">'+S.bk.replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</textarea><button class="big" style="margin-top:8px" onclick="cpBk()">📋 কপি করুন</button><div class="small" id="bm"></div>':'')+'<label>ব্যাকআপ ফেরত আনুন (পুরনো ডেটা মুছে যাবে)</label><textarea id="rst" style="min-height:90px" placeholder="এখানে ব্যাকআপের লেখা পেস্ট করুন"></textarea><button class="big" style="margin-top:8px" onclick="doRst()">ফেরত আনুন</button>'+(S.rm?'<div class="alert '+(S.rm.ok?'g':'r')+'">'+S.rm.t+'</div>':'')+'</div>';}
+function sp(v){S.set.phone=v.replace(/[^0-9+]/g,'');save();R();}
+function sn(v){S.set.note=v;save();}
+function vSos(){
+ var p=S.set.phone||'';
+ var nt=(S.set.note||'').replace(/&/g,'&amp;').replace(/</g,'&lt;');
+ var a='display:block;text-align:center;text-decoration:none;font-weight:700;border-radius:14px;padding:15px;color:#fff;';
+ var h='<div class="alert r">অজ্ঞান, খিঁচুনি, শ্বাসকষ্ট বা ঠোঁট নীল হলে: মুখে কিছু না দিয়ে এখনই ৯৯৯ বা হাসপাতালে নিন।</div>';
+ h+='<a href="tel:999" style="'+a+'background:var(--r)">📞 জরুরি সেবা ৯৯৯</a>';
+ h+='<div class="card"><h2>👨‍⚕️ ডাক্তারের নম্বর</h2><input type="tel" inputmode="tel" placeholder="01XXXXXXXXX" value="'+p+'" onchange="sp(this.value)">'+(p?'<a href="tel:'+p+'" style="'+a+'background:var(--pri);margin-top:10px">📞 ডাক্তারকে ফোন করুন</a>':'')+'</div>';
+ h+='<div class="card"><h2>🔻 সুগার কমলে</h2><div class="small">৩.৯ mmol/L (৭০ mg/dL)-এর নিচে। কাঁপুনি, ঘাম, বুক ধড়ফড়, মাথা ঘোরা, বিভ্রান্তি।</div>'+
+ '<div class="f">১. জ্ঞান থাকলে ও গিলতে পারলে ১৫ গ্রাম কার্ব খান: আধা কাপ জুস বা সাধারণ সোডা, অথবা ১ টেবিল চামচ চিনি বা মধু, অথবা গ্লুকোজ ট্যাবলেট।</div>'+
+ '<div class="f">২. ১৫ মিনিট অপেক্ষা করে আবার মাপুন। ৭০-এর নিচে থাকলে আবার ১৫ গ্রাম খান, ঠিক না হওয়া পর্যন্ত।</div>'+
+ '<div class="f">৩. ঠিক হলে একটু কার্ব ও প্রোটিন খান (যেমন রুটি-ডিম)।</div>'+
+ '<div class="f">৪. ৫৪ mg/dL (৩.০ mmol/L)-এর নিচে হলে গুরুতর: পাশে কাউকে রাখুন ও এখনই ডাক্তারকে জানান।</div>'+
+ '<div class="f">৫. প্রতিবার সুগার কমলে ডাক্তারকে জানান, ওষুধ বদলাতে হতে পারে।</div></div>';
+ h+='<div class="card"><h2>🔺 সুগার অনেক বেশি হলে</h2><div class="small">১৬.৭ mmol/L (৩০০ mg/dL)-এর বেশি।</div>'+
+ '<div class="f">• সেদিনই ডাক্তারের সাথে কথা বলুন।</div>'+
+ '<div class="f">• নিজে ইনসুলিন বা ওষুধ বাড়াবেন না।</div>'+
+ '<div class="f">• ডাক্তার নিষেধ না করলে পানি খান।</div>'+
+ '<div class="f">• অসুস্থ লাগলে বা সুগার অনেক বেশি থাকলে ভারী হাঁটা বা ব্যায়াম বন্ধ রাখুন।</div>'+
+ '<div class="alert r">এই লক্ষণ থাকলে এখনই হাসপাতালে: বমি, পেটব্যথা, ফলের মতো গন্ধের শ্বাস, দ্রুত গভীর শ্বাস, বিভ্রান্তি, খুব ঘুম ঘুম ভাব, অনেক পিপাসা ও পানিশূন্যতা, শরীরের একদিকে দুর্বলতা, খিঁচুনি।</div></div>';
+ h+='<div class="card"><h2>🏥 কখন ডাক্তার</h2><div class="alert r">আজই: ঠোঁট বা মুখ নীল, শ্বাসকষ্ট, বুকে চাপ, চোখে হঠাৎ তীব্র ব্যথা বা দেখা কমে যাওয়া।</div>'+
+ '<div class="alert y">২-৩ দিনের মধ্যে:<br>• হাত-পা ঝিমঝিম, অবশ বা জ্বালা<br>• হাত-পা বা মুখ ফোলা, শরীরে পানি জমা (প্রস্রাব কমে গেলে বা ফেনা হলে দেরি নয়)<br>• চোখে ঝাপসা<br>• পায়ে ঘা, লাল হওয়া, ফোলা বা জ্বর<br>• বারবার সুগার কমা বা বেশি থাকা<br>• অকারণে ওজন কমা</div>'+
+ '<div class="small">নিয়মিত চোখ ও পায়ের পরীক্ষা করান।</div></div>';
+ h+='<div class="card"><h2>❌ যা করবেন না</h2>'+
+ '<div class="f">• ডাক্তার ছাড়া ওষুধ বা ইনসুলিন বাড়ানো, কমানো বা বন্ধ করা</div>'+
+ '<div class="f">• ওষুধ খেয়ে খাবার বাদ দেওয়া</div>'+
+ '<div class="f">• অজ্ঞান ব্যক্তির মুখে কিছু দেওয়া</div>'+
+ '<div class="f">• খালি পায়ে হাঁটা, অবশ পায়ে গরম সেঁক দেওয়া</div>'+
+ '<div class="f">• ঝাড়ফুঁক বা অপ্রমাণিত ভেষজের ভরসায় বসে থাকা</div>'+
+ '<div class="f">• ঘা, ফোলা বা ঝিমঝিমকে সামান্য ভেবে অবহেলা করা</div>'+
+ '<div class="f">• রোজায় সুগার খুব কমলে বা বাড়লে কী করতে হবে, ডাক্তারকে আগেই জিজ্ঞেস করে নিন</div></div>';
+ h+='<div class="card"><h2>📝 ডাক্তারের নির্দেশ</h2><div class="small">ডাক্তার যা বলেছেন নিজে লিখে রাখুন (ওষুধ, কখন কী করতে হবে)।</div><textarea style="min-height:120px" onchange="sn(this.value)">'+nt+'</textarea></div>';
+ h+=shBtn();
+ h+='<div class="small" style="padding:6px 4px">এগুলো সাধারণ নির্দেশিকা, ডাক্তারের বিকল্প নয়। আপনার ডাক্তারের লিখিত পরিকল্পনা থাকলে সেটাই মানুন।</div>';
+ return h;
+}
+function sl(k,v){var x=parseFloat(v);if(!(x>0))return;S.set[k]=MG()?x/18:x;save();}
+function clr(){if(!S.clr){S.clr=true;R();return;}S.readings=[];S.days={};S.clr=false;save();R();}
+function setT(t){S.type=t;R();}
+function addR(){
+ var x=parseFloat(document.getElementById('sv').value);
+ var v=MG()?x/18:x;
+ if(!(v>=1&&v<=40)){S.msg='সঠিক সংখ্যা লিখুন ('+ul()+')।';R();return;}
+ S.msg='';var n=Date.now();S.readings.push({t:n,d:dk(),v:v,type:S.type});save();R();
+}
+function tmed(){var d=wday(dk());d.med=!d.med;save();R();}
+function wk(n){var d=wday(dk());d.walk=Math.max(0,d.walk+n);save();R();}
+function tab(t){S.tab=t;S.msg='';S.clr=false;S.rm=null;R();window.scrollTo(0,0);}
+function R(){
+ document.getElementById('m').innerHTML=({today:vToday,hist:vHist,food:vFood,sos:vSos,set:vSet})[S.tab]();
+ var N=[['today','🏠','আজ'],['hist','📋','ইতিহাস'],['food','🍚','খাবার'],['sos','🚨','জরুরি'],['set','⚙️','সেটিং']];
+ document.getElementById('nv').innerHTML=N.map(function(n){return '<button class="'+(S.tab===n[0]?'on':'')+'" onclick="tab(\''+n[0]+'\')"><b>'+n[1]+'</b>'+n[2]+'</button>';}).join('');
+ if(S.tab==='food')fillFood();
+ document.getElementById('m').style.zoom=S.set.fs||1;
+}
+(function(){var d=new Date();var D=['রবিবার','সোমবার','মঙ্গলবার','বুধবার','বৃহস্পতিবার','শুক্রবার','শনিবার'];document.getElementById('dt').textContent=D[d.getDay()]+', '+bn(d.getDate())+'/'+bn(d.getMonth()+1)+'/'+bn(d.getFullYear());})();
+/* ===== v2: language switch + medicine tracking ===== */
+var TABS=['today','hist','food','sos','set'];
+var SLOTS=['m','n','e'],RELS=['f','a'];
+function EN(){return S.set.lang==='en';}
+function T(b,e){return EN()?e:b;}
+function bn(s){s=String(s);return EN()?s:s.replace(/\d/g,function(d){return '০১২৩৪৫৬৭৮৯'[d];});}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');}
+function setL(i){S.set.lang=i?'en':'bn';save();R();}
+function tabI(i){S.tab=TABS[i];S.msg='';S.clr=false;S.rm=null;S.ms=null;S.mr=null;R();window.scrollTo(0,0);}
+function setTL(){TL.fast=T('খালি পেটে','Fasting');TL.post=T('খাওয়ার ২ ঘণ্টা পরে','2 h after meal');TL.other=T('অন্য সময়','Other time');}
+function slN(s){return {m:T('সকাল','Morning'),n:T('দুপুর','Noon'),e:T('রাত','Night')}[s]||'';}
+function rlN(r){return {f:T('খালি পেটে','Empty stomach'),a:T('খাওয়ার পরে','After meal')}[r]||'';}
+function autoSlot(){var h=new Date().getHours();return h<11?'m':(h<17?'n':'e');}
+function tm(t){var d=new Date(t),h=d.getHours(),m=String(d.getMinutes()).padStart(2,'0');return bn(h%12||12)+':'+bn(m)+' '+(EN()?(h<12?'AM':'PM'):(h<12?'সকাল':'বিকাল'));}
+function fd(t){var d=new Date(t);return bn(d.getDate())+'/'+bn(d.getMonth()+1)+'/'+bn(d.getFullYear());}
+function medDone(d){return !!d.med||(d.doses||[]).some(function(x){return x.ok;});}
+function st(v,t){
+ if(v<3.9)return{c:'r',m:T('অনেক কম','Very low'),a:T('সুগার খুব কম। এখনই বাড়ির কাউকে জানান এবং ডাক্তারের নির্দেশমতো ব্যবস্থা নিন। খারাপ লাগলে জরুরি সেবা নিন।','Sugar is very low. Tell someone at home now and follow your doctor’s instructions. Get emergency help if you feel unwell.')};
+ if(v>16.7)return{c:'r',m:T('অনেক বেশি','Very high'),a:T('সুগার অনেক বেশি। আজই ডাক্তার বা চিকিৎসা কেন্দ্রে যোগাযোগ করুন।','Sugar is very high. Contact a doctor or clinic today.')};
+ var lim=t==='fast'?S.set.fast:S.set.post;
+ if(v<=lim)return{c:'g',m:T('লক্ষ্যের মধ্যে','Within target')};
+ return{c:'y',m:T('লক্ষ্যের চেয়ে একটু বেশি','A bit above target')};
+}
+function addR(){
+ var x=parseFloat(document.getElementById('sv').value),v=MG()?x/18:x;
+ if(!(v>=1&&v<=40)){S.msg=T('সঠিক সংখ্যা লিখুন (','Enter a valid number (')+ul()+').';R();return;}
+ S.msg='';S.readings.push({t:Date.now(),d:dk(),v:v,type:S.type});save();R();
+}
+function sSlot(i){S.ms=SLOTS[i];R();}
+function sRel(i){S.mr=RELS[i];R();}
+function dose(i,ok){
+ var nm=i<0?'':((S.set.meds||[])[i]||{n:''}).n;
+ var d=wday(dk());d.doses=d.doses||[];
+ var s=S.ms||autoSlot(),r=S.mr||'a';
+ d.doses=d.doses.filter(function(x){return !(x.s===s&&x.r===r&&x.m===nm);});
+ d.doses.push({t:Date.now(),s:s,r:r,m:nm,ok:ok});save();R();
+}
+function delDose(i){var d=wday(dk());(d.doses||[]).splice(i,1);save();R();}
+function addMed(){
+ var v=document.getElementById('mn').value.trim().slice(0,40);if(!v)return;
+ S.set.meds=S.set.meds||[];
+ if(S.set.meds.length>=8||S.set.meds.some(function(m){return m.n===v;}))return;
+ S.set.meds.push({n:v});save();R();
+}
+function delMed(i){(S.set.meds||[]).splice(i,1);save();R();}
+
+function medCard(){
+ var d=day(dk()),ds=d.doses||[],s=S.ms||autoSlot(),r=S.mr||'a',ms=S.set.meds||[];
+ var h='<div class="card"><h2>💊 '+T('ওষুধ','Medicine')+'</h2><div class="small">'+T('তারিখ ও সময় নিজে থেকে বসে যায়।','Date and time are filled in automatically.')+'</div><div class="row" style="margin:8px 0">';
+ SLOTS.forEach(function(x,i){h+='<button class="'+(s===x?'on':'')+'" onclick="sSlot('+i+')">'+slN(x)+'</button>';});
+ h+='</div><div class="row">';
+ RELS.forEach(function(x,i){h+='<button class="'+(r===x?'on':'')+'" onclick="sRel('+i+')">'+rlN(x)+'</button>';});
+ h+='</div>';
+ var list=ms.length?ms.map(function(m,i){return [i,m.n];}):[[-1,T('ওষুধ','Medicine')]];
+ list.forEach(function(it){
+  var nm=it[0]<0?'':it[1];
+  var rec=ds.filter(function(x){return x.s===s&&x.r===r&&x.m===nm;})[0];
+  h+='<div class="f" style="align-items:center"><div style="flex:1"><b>'+esc(it[1])+'</b>'+(rec?'<div class="small">'+(rec.ok?'✅ ':'❌ ')+tm(rec.t)+'</div>':'')+'</div><button class="'+(rec&&rec.ok?'p':'')+'" onclick="dose('+it[0]+',true)">'+T('খেয়েছি','Taken')+'</button><button class="'+(rec&&!rec.ok?'on':'')+'" onclick="dose('+it[0]+',false)">'+T('খাইনি','Missed')+'</button></div>';
+ });
+ if(!ms.length)h+='<div class="small">'+T('ওষুধের নাম রাখতে চাইলে সেটিংয়ে যোগ করুন (ঐচ্ছিক)।','To keep medicine names, add them in Settings (optional).')+'</div>';
+ if(ds.length){
+  h+='<div class="small" style="margin-top:10px"><b>'+T('আজকের ওষুধের হিসাব','Today’s medicine log')+'</b></div>';
+  ds.map(function(x,i){return {x:x,i:i};}).sort(function(a,b){return b.x.t-a.x.t;}).forEach(function(o){
+   var x=o.x;
+   h+='<div class="f" style="align-items:center;padding:6px 0"><div style="flex:1" class="small">'+slN(x.s)+' · '+rlN(x.r)+(x.m?' · '+esc(x.m):'')+'<br>'+(x.ok?'✅ ':'❌ ')+fd(x.t)+', '+tm(x.t)+'</div><button style="min-height:40px;padding:6px 12px" onclick="delDose('+o.i+')">✕</button></div>';
+  });
+ }
+ return h+'</div>';
+}
+
+function vToday(){
+ var k=dk(),d=day(k),rs=S.readings.filter(function(r){return r.d===k;}).sort(function(a,b){return b.t-a.t;});
+ var done=(rs.length?1:0)+(medDone(d)?1:0)+(d.walk>=S.set.walk?1:0);
+ var h='<div class="card"><h2>'+T('আজকের কাজ: ','Today’s tasks: ')+bn(done)+'/'+bn(3)+'</h2><div class="bar"><i style="width:'+(done/3*100)+'%"></i></div><div class="small">'+T('সুগার মাপা · ওষুধ খাওয়া · হাঁটা','Sugar check · Medicine · Walk')+'</div></div>';
+ h+='<div class="card"><h2>🩸 '+T('সুগার লিখুন','Log sugar')+'</h2><div class="row">';
+ ['fast','post','other'].forEach(function(t){h+='<button class="'+(S.type===t?'on':'')+'" onclick="setT(\''+t+'\')">'+TL[t]+'</button>';});
+ h+='</div><label for="sv">'+T('মাপ (','Reading (')+ul()+')</label><input class="num" id="sv" type="number" inputmode="decimal" step="0.1" placeholder="'+bn(MG()?'120':'6.5')+'"><div class="row" style="margin-top:8px"><button onclick="voice(\'sv\',\'bn-BD\',\'num\')">🎤 বাংলা</button><button onclick="voice(\'sv\',\'en-US\',\'num\')">🎤 English</button></div><div class="small" id="vm_sv"></div>'+voiceHelp();
+ if(S.msg)h+='<div class="alert r">'+S.msg+'</div>';
+ h+='<button class="p big" style="margin-top:10px" onclick="addR()">'+T('সংরক্ষণ করুন','Save')+'</button></div>';
+ if(rs.length){
+  h+='<div class="card"><h2>'+T('আজকের সুগার','Today’s sugar')+'</h2>';
+  rs.forEach(function(r,i){var s=st(r.v,r.type);
+   h+='<div class="f"><div style="flex:1"><span class="val" style="font-size:'+(i?26:40)+'px">'+fmt(r.v)+'</span> <span class="small">'+ul()+'</span><div class="small">'+TL[r.type]+' · '+tm(r.t)+'</div></div><span class="chip '+s.c+'">'+s.m+'</span></div>';
+   if(s.a&&i===0)h+='<div class="alert r">'+s.a+'</div>';});
+  h+='</div>';
+ }
+ h+=medCard();
+ var w=d.walk,gl=S.set.walk;
+ h+='<div class="card"><h2>🚶 '+T('আজ হেঁটেছি: ','Walked today: ')+bn(w)+' / '+bn(gl)+T(' মিনিট',' min')+'</h2><div class="bar"><i style="width:'+Math.min(100,w/gl*100)+'%"></i></div><div class="row"><button onclick="wk(-5)">−'+bn(5)+'</button><button class="p" onclick="wk(5)">+'+bn(5)+T(' মিনিট',' min')+'</button><button class="p" onclick="wk(10)">+'+bn(10)+T(' মিনিট',' min')+'</button></div>'+(w>=gl?'<div class="alert g" style="margin-top:10px">'+T('মাশাআল্লাহ, আজকের হাঁটা পূর্ণ! 🎉','Well done, today’s walk goal is complete! 🎉')+'</div>':'')+'</div>';
+ h+=remCard();
+ h+='<div class="small" style="padding:6px 4px">'+T('এটি ডাক্তারের বিকল্প নয়। লক্ষ্য ও ওষুধ ডাক্তারের পরামর্শমতো ঠিক করুন।','This does not replace a doctor. Set targets and medicines as your doctor advises.')+'</div>';
+ return h;
+}
+
+function vHist(){
+ var h='<div class="card"><h2>'+T('গত ১৪ দিন','Last 14 days')+'</h2>',any=false;
+ for(var i=0;i<14;i++){
+  var dt=new Date();dt.setDate(dt.getDate()-i);var k=dk(dt);
+  var rs=S.readings.filter(function(r){return r.d===k;}).sort(function(a,b){return a.t-b.t;}),d=day(k),ds=(d.doses||[]).slice().sort(function(a,b){return a.t-b.t;});
+  if(!rs.length&&!ds.length&&!d.med&&!d.walk)continue;any=true;
+  h+='<div class="f" style="display:block"><b>'+fd(dt.getTime())+'</b><div class="small">'+T('হাঁটা ','Walk ')+bn(d.walk)+T(' মিনিট',' min')+(d.med&&!ds.length?' · 💊 ✅':'')+'</div><div>';
+  rs.forEach(function(r){var s=st(r.v,r.type);h+='<span class="chip '+s.c+'" style="margin:3px 4px 0 0">'+fmt(r.v)+' <span style="font-weight:400">('+TL[r.type].split(' ')[0]+')</span></span>';});
+  h+='</div>';
+  ds.forEach(function(x){h+='<div class="small">💊 '+slN(x.s)+' · '+rlN(x.r)+(x.m?' · '+esc(x.m):'')+' · '+(x.ok?'✅':'❌')+' '+tm(x.t)+'</div>';});
+  h+='</div>';
+ }
+ if(!any)h+='<div class="small">'+T('এখনো কোনো রেকর্ড নেই। "আজ" ট্যাবে সুগার লিখুন।','No records yet. Log your sugar in the Today tab.')+'</div>';
+ h+='</div><button class="big" onclick="S.rep=!S.rep;R()">📄 '+T('ডাক্তারের জন্য রিপোর্ট','Report for the doctor')+'</button>'+sharePanel('r');
+ if(S.rep)h+='<div class="card"><div class="small">'+T('নিচের লেখা কপি করে মেসেজে পাঠাতে পারেন:','Copy the text below and send it as a message:')+'</div><textarea readonly onclick="this.select()">'+esc(report())+'</textarea></div>';
+ return h;
+}
+function report(){
+ var l=[T('সুগার রিপোর্ট (গত ৭ দিন), একক: ','Sugar report (last 7 days), unit: ')+ul()];
+ for(var i=6;i>=0;i--){
+  var dt=new Date();dt.setDate(dt.getDate()-i);var k=dk(dt);
+  var rs=S.readings.filter(function(r){return r.d===k;}).sort(function(a,b){return a.t-b.t;}),d=day(k),ds=d.doses||[];
+  l.push(fd(dt.getTime())+': '+(rs.length?rs.map(function(r){return fmt(r.v)+' ('+TL[r.type]+')';}).join(', '):T('রেকর্ড নেই','no records'))+' | '+T('হাঁটা ','walk ')+bn(d.walk)+T(' মিনিট',' min')+(ds.length?' | '+T('ওষুধ ','meds ')+bn(ds.filter(function(x){return x.ok;}).length)+'/'+bn(ds.length):''));
+ }
+ var f=S.readings.filter(function(r){return r.type==='fast'&&(Date.now()-r.t)<7*864e5;});
+ if(f.length)l.push(T('খালি পেটে গড়: ','Fasting average: ')+fmt(f.reduce(function(a,r){return a+r.v;},0)/f.length));
+ return l.join('\n');
+}
+
+function vFood(){
+ return '<div class="card"><h2>🍚 '+T('খাবারের গাইড','Food guide')+'</h2><div class="row" style="margin-bottom:8px"><span class="chip g">'+T('সবুজ: ভালো','Green: good')+'</span><span class="chip y">'+T('হলুদ: মেপে খান','Yellow: portion')+'</span><span class="chip r">'+T('লাল: এড়ান','Red: avoid')+'</span></div><input id="fq" placeholder="'+T('খুঁজুন: ভাত, আম, মিষ্টি…','Search food, e.g. rice, mango…')+'" oninput="fillFood()"><div class="small" style="margin-top:6px">'+T('সাধারণ নির্দেশনা, আনুমানিক। প্রত্যেক রোগীর জন্য আলাদা, তাই ডাক্তার বা ডায়েটিশিয়ানের সাথে মিলিয়ে নিন।','General guidance, approximate. Every patient is different, so check with your doctor or dietitian.')+'</div></div><div class="card" id="fl"></div>';
+}
+
+function fontCard(){var f=S.set.fs||1;var o=[[1,T('সাধারণ','Normal')],[1.2,T('বড়','Large')],[1.4,T('আরও বড়','Extra large')]];return '<div class="card"><h2>🔤 '+T('লেখার আকার','Text size')+'</h2><div class="row">'+o.map(function(x){return '<button class="'+(f===x[0]?'on':'')+'" onclick="setFs('+x[0]+')">'+x[1]+'</button>';}).join('')+'</div></div>';}
+function cpBk(){var t=document.getElementById('bkt'),m=document.getElementById('bm');t.select();var ok=false;try{ok=document.execCommand('copy');}catch(e){}m.textContent=ok?T('কপি হয়েছে। এখন নিজেকে মেসেজ বা নোটে পেস্ট করে রাখুন।','Copied. Now paste it into a message or note to yourself.'):T('লেখাটা চেপে ধরে কপি করুন।','Press and hold the text to copy it.');}
+function doRst(){
+ var rv=document.getElementById('rst').value.trim();
+ if(!rv){S.rm={ok:false,t:T('ঘরটা খালি। আগে ব্যাকআপের লেখা পেস্ট করুন।','The box is empty. Paste your backup text first.')};R();return;}
+ try{var o=JSON.parse(rv);if(!o||!Array.isArray(o.readings)||typeof o.days!=='object'||!o.days)throw 0;S.readings=o.readings;S.days=o.days;S.set=Object.assign({},DEF,o.set||{});save();S.rm={ok:true,t:T('ব্যাকআপ ফেরত এসেছে ✅','Backup restored ✅')};}
+ catch(e){S.rm={ok:false,t:T('ব্যাকআপের লেখাটা ঠিক নেই। পুরোটা কপি করে পেস্ট করুন।','The backup text is not valid. Copy all of it and paste again.')};}
+ R();
+}
+function backupCard(){
+ return '<div class="card"><h2>💾 '+T('ব্যাকআপ','Backup')+'</h2><div class="small">'+T('ডেটা হারানোর ভয় কমাতে সপ্তাহে একবার ব্যাকআপ নিয়ে নিজের মেসেজ বা নোটে রেখে দিন।','To avoid losing data, make a backup once a week and keep it in your own messages or notes.')+'</div><button class="big p" style="margin:10px 0" onclick="mkBk()">'+T('ব্যাকআপ তৈরি করুন','Create backup')+'</button>'+(S.bk?'<textarea id="bkt" readonly style="min-height:90px" onclick="this.select()">'+esc(S.bk)+'</textarea><button class="big" style="margin-top:8px" onclick="cpBk()">📋 '+T('কপি করুন','Copy')+'</button><div class="small" id="bm"></div>':'')+'<label>'+T('ব্যাকআপ ফেরত আনুন (পুরনো ডেটা মুছে যাবে)','Restore a backup (current data will be replaced)')+'</label><textarea id="rst" style="min-height:90px" placeholder="'+T('এখানে ব্যাকআপের লেখা পেস্ট করুন','Paste your backup text here')+'"></textarea><button class="big" style="margin-top:8px" onclick="doRst()">'+T('ফেরত আনুন','Restore')+'</button>'+(S.rm?'<div class="alert '+(S.rm.ok?'g':'r')+'">'+S.rm.t+'</div>':'')+'</div>';
+}
+
+function vSet(){
+ var u=MG();function cv(x){return u?Math.round(x*18):x;}
+ var ms=S.set.meds||[];
+ var h='<div class="card"><h2>🌐 '+T('ভাষা','Language')+'</h2><div class="row"><button class="'+(EN()?'':'on')+'" onclick="setL(0)">বাংলা</button><button class="'+(EN()?'on':'')+'" onclick="setL(1)">English</button></div></div>';
+ h+='<div class="card"><h2>⚙️ '+T('সেটিং','Settings')+'</h2><label>'+T('সুগারের একক (গ্লুকোমিটারে যা লেখা)','Sugar unit (as shown on your glucometer)')+'</label><select onchange="S.set.unit=this.value;save();R()"><option value="mmol"'+(u?'':' selected')+'>mmol/L</option><option value="mg"'+(u?' selected':'')+'>mg/dL</option></select>';
+ h+='<label>'+T('খালি পেটে সর্বোচ্চ লক্ষ্য (','Fasting upper target (')+ul()+')</label><input type="number" inputmode="decimal" value="'+cv(S.set.fast)+'" onchange="sl(\'fast\',this.value)">';
+ h+='<label>'+T('খাওয়ার ২ ঘণ্টা পরে সর্বোচ্চ লক্ষ্য (','Upper target 2 h after meal (')+ul()+')</label><input type="number" inputmode="decimal" value="'+cv(S.set.post)+'" onchange="sl(\'post\',this.value)">';
+ h+='<label>'+T('দৈনিক হাঁটার লক্ষ্য (মিনিট)','Daily walking goal (minutes)')+'</label><input type="number" inputmode="numeric" value="'+S.set.walk+'" onchange="S.set.walk=Math.max(1,parseInt(this.value)||30);save()">';
+ h+='<div class="small" style="margin-top:8px">'+T('এগুলো সাধারণ ডিফল্ট। ডাক্তার যে লক্ষ্য দিয়েছেন সেটাই বসান।','These are general defaults. Enter the targets your doctor gave you.')+'</div></div>';
+ h+='<div class="card"><h2>💊 '+T('আমার ওষুধ (ঐচ্ছিক)','My medicines (optional)')+'</h2><div class="small">'+T('নাম লিখে রাখলে প্রতিটার জন্য আলাদা "খেয়েছি / খাইনি" দেওয়া যাবে।','Add names to mark each one as Taken or Missed.')+'</div>';
+ ms.forEach(function(m,i){h+='<div class="f" style="align-items:center"><div style="flex:1"><b>'+esc(m.n)+'</b></div><button style="min-height:40px;padding:6px 12px" onclick="delMed('+i+')">✕</button></div>';});
+ h+='<input id="mn" maxlength="40" placeholder="'+T('ওষুধের নাম','Medicine name')+'" style="margin-top:8px"><button class="p big" style="margin-top:8px" onclick="addMed()">'+T('যোগ করুন','Add')+'</button></div>';
+ h+=installCard()+fontCard()+backupCard();
+ h+='<div class="card"><h2>'+T('ডেটা','Data')+'</h2><div class="small">'+T('সব তথ্য শুধু এই ফোনের ব্রাউজারে থাকে, কোথাও পাঠানো হয় না। ব্রাউজারের ডেটা মুছলে হারিয়ে যাবে।','All data stays in this phone’s browser and is not sent anywhere. Clearing browser data will erase it.')+'</div><button class="big" style="margin-top:10px" onclick="clr()">'+(S.clr?T('নিশ্চিত? আবার চাপুন, সব মুছে যাবে','Sure? Tap again to erase everything'):T('সব রেকর্ড মুছুন','Erase all records'))+'</button></div>';
+ return h;
+}
+
+function vSosEn(){
+ var p=S.set.phone||'',nt=esc(S.set.note||'');
+ var a='display:block;text-align:center;text-decoration:none;font-weight:700;border-radius:14px;padding:15px;color:#fff;';
+ var h='<div class="alert r">If unconscious, having a seizure, struggling to breathe, or lips turn blue: give nothing by mouth and call 999 or go to hospital now.</div>';
+ h+='<a href="tel:999" style="'+a+'background:var(--r)">📞 Emergency 999</a>';
+ h+='<div class="card"><h2>👨‍⚕️ Doctor’s number</h2><input type="tel" inputmode="tel" placeholder="01XXXXXXXXX" value="'+esc(p)+'" onchange="sp(this.value)">'+(p?'<a href="tel:'+esc(p)+'" style="'+a+'background:var(--pri);margin-top:10px">📞 Call the doctor</a>':'')+'</div>';
+ h+='<div class="card"><h2>🔻 If sugar is low</h2><div class="small">Below 3.9 mmol/L (70 mg/dL). Shaking, sweating, racing heart, dizziness, confusion.</div>'+
+ '<div class="f">1. If awake and able to swallow, take 15 g of carbs: half a cup of juice or regular soda, or 1 tablespoon of sugar or honey, or glucose tablets.</div>'+
+ '<div class="f">2. Wait 15 minutes and check again. If still below 70, take another 15 g. Repeat until it is 70 or above.</div>'+
+ '<div class="f">3. Once it is back up, eat a small snack with carbs and protein (for example roti and egg).</div>'+
+ '<div class="f">4. Below 54 mg/dL (3.0 mmol/L) is serious: keep someone with you and inform the doctor right away.</div>'+
+ '<div class="f">5. Tell the doctor after every low; medicine doses may need changing.</div></div>';
+ h+='<div class="card"><h2>🔺 If sugar is very high</h2><div class="small">Above 16.7 mmol/L (300 mg/dL).</div>'+
+ '<div class="f">• Speak to a doctor the same day.</div><div class="f">• Do not raise insulin or medicine on your own.</div><div class="f">• Drink water unless your doctor has limited fluids.</div><div class="f">• Skip heavy walking or exercise if you feel unwell or sugar is very high.</div>'+
+ '<div class="alert r">Go to hospital now if you have: vomiting, stomach pain, fruity-smelling breath, fast deep breathing, confusion, unusual drowsiness, extreme thirst and dehydration, weakness on one side, or a seizure.</div></div>';
+ h+='<div class="card"><h2>🏥 When to see a doctor</h2><div class="alert r">Today: blue lips or face, trouble breathing, chest pressure, sudden severe eye pain or sudden loss of vision.</div>'+
+ '<div class="alert y">Within 2–3 days:<br>• Tingling, numbness or burning in hands or feet<br>• Swollen hands, feet or face, or fluid build-up (do not wait if urine is reduced or foamy)<br>• Blurred vision<br>• Foot sores that do not heal, redness, swelling or fever<br>• Repeated lows or persistently high readings<br>• Unexplained weight loss</div><div class="small">Get regular eye and foot checks.</div></div>';
+ h+='<div class="card"><h2>❌ Do not</h2>'+
+ '<div class="f">• Raise, lower or stop insulin or medicine without your doctor</div><div class="f">• Take medicine and then skip meals</div><div class="f">• Give anything by mouth to an unconscious person</div><div class="f">• Walk barefoot or apply hot packs to numb feet</div><div class="f">• Rely on spiritual healers or unproven herbal remedies instead of treatment</div><div class="f">• Ignore sores, swelling or tingling</div><div class="f">• If fasting for Ramadan, ask your doctor in advance what to do if sugar goes very low or high</div></div>';
+ h+='<div class="card"><h2>📝 Doctor’s instructions</h2><div class="small">Write down what your doctor advised (medicines, what to do and when).</div><textarea style="min-height:120px" onchange="sn(this.value)">'+nt+'</textarea></div>';
+ h+=shBtn();
+ h+='<div class="small" style="padding:6px 4px">This is general guidance, not a substitute for your doctor. If your doctor gave you a written plan, follow that.</div>';
+ return h;
+}
+
+function R(){
+ setTL();
+ var en=EN();
+ var D=en?['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday']:['রবিবার','সোমবার','মঙ্গলবার','বুধবার','বৃহস্পতিবার','শুক্রবার','শনিবার'];
+ var now=new Date();
+ document.querySelector('header').innerHTML='<div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><h1><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true" style="vertical-align:-6px;margin-right:6px"><rect width="32" height="32" rx="7" fill="#16805a"/><path d="M16 5 L9.6 15.5 A7 7 0 1 0 22.4 15.5 Z" fill="#fff"/><circle cx="13.3" cy="20.2" r="1.7" fill="#16805a"/></svg>'+T('সুগার সাথী','Sugar Sathi')+'</h1><div class="row" style="flex:none;gap:4px;flex-wrap:nowrap"><button class="'+(en?'':'on')+'" style="padding:6px 10px;min-height:40px;font-size:15px" onclick="setL(0)">বাংলা</button><button class="'+(en?'on':'')+'" style="padding:6px 10px;min-height:40px;font-size:15px" onclick="setL(1)">EN</button></div></div><div class="sub">'+D[now.getDay()]+', '+fd(now.getTime())+'</div>';
+ var V={today:vToday,hist:vHist,food:vFood,sos:vSos2,set:vSet};
+ document.getElementById('m').innerHTML=V[S.tab]()+footer();
+ var N=[['🏠',T('আজ','Today')],['📋',T('ইতিহাস','History')],['🍚',T('খাবার','Food')],['🚨',T('জরুরি','SOS')],['⚙️',T('সেটিং','Settings')]];
+ document.getElementById('nv').innerHTML=N.map(function(n,i){return '<button class="'+(S.tab===TABS[i]?'on':'')+'" onclick="tabI('+i+')"><b>'+n[0]+'</b>'+n[1]+'</button>';}).join('');
+ if(S.tab==='food')fillFood();
+ document.getElementById('m').style.zoom=S.set.fs||1;
+}
+
+/* ===== v2.1: English food list ===== */
+var FOODS_EN=[
+['Rice (bhat)','½ to 1 cup cooked rice (agree the amount with your doctor)','Fill half the plate with vegetables and keep the rice small.'],
+['Whole-wheat roti','Up to 2 medium rotis, usually','Not on top of a large portion of rice.'],
+['Puffed rice (muri) / flattened rice (chira)','1 handful','A lot on its own can raise sugar. Better with egg or nuts.'],
+['Leafy greens & vegetables (bottle gourd, pointed gourd, okra, bitter gourd, red spinach)','Fill up on them, with little oil','Rich in fibre, so sugar rises slowly.'],
+['Fish','1 piece (3–4 if small fish)','Curry or steamed is better than fried.'],
+['Egg','1','Boiled, or cooked in a little oil.'],
+['Chicken / meat','1 piece','Remove fat and avoid too much oil.'],
+['Lentils (dal)','½ cup','Dal has carbs, so cut down the rice to match.'],
+['Potato','1 small','Not too much mashed (bhorta) or fried.'],
+['Guava, java plum (jam), apple','1 small, or a little','Better with the skin on.'],
+['Mango, banana, lychee, jackfruit','1–2 pieces, not too much at once','Very sweet fruits, keep portions small.'],
+['Dates (at iftar)','1–2','Do not eat many at once.'],
+['Nuts','1 handful','Unsalted is best.'],
+['Salad (cucumber, tomato, carrot)','1 bowl','Eating it before the meal fills you up, so you need less rice.'],
+['Beans, yardlong beans, ridge gourd, snake gourd, pumpkin, raw papaya','Fill up on them, with little oil','Low in carbs and full of fibre.'],
+['Small fish (mola, dhela, punti), hilsa, rohu, shing','1 piece, or 3–4 small fish','Curry or steamed is good, fried is less so.'],
+['Prawns','4–5 medium','Cook with little oil.'],
+['Plain yoghurt (no sugar)','½ cup','Avoid sweet yoghurt.'],
+['Lemon water (no sugar)','1 glass','Do not add sugar or jaggery.'],
+['Khichuri','½ to 1 cup','Better with vegetables and egg; measure it like rice.'],
+['Panta bhat (fermented rice)','½–1 cup, same as rice','Count it as rice, not extra.'],
+['Brown flour or brown rice (roti / rice)','Same portion as the white kind','More fibre, but still measure the portion.'],
+['Bread, plain biscuits','1–2 slices','Avoid sweet biscuits and cake.'],
+['Chickpeas (boiled or bhuna), masoor, moong dal','½ cup','Good protein, but it also has carbs.'],
+['Sweet pumpkin, sweet potato, taro (kochu)','1 small piece','High in starch, not too much with rice.'],
+['Orange, malta, grapes, pineapple','1 small, or 5–6 grapes','Whole fruit, not juice.'],
+['Watermelon, melon, ripe papaya','1 small slice','Not too much at once.'],
+['Coconut water','½–1 glass','Has natural sugar, do not overdo it.'],
+['Milk (no sugar)','1 glass','Avoid sweetened milk and milk tea.'],
+['Haleem','Small half bowl','Made with lentils, wheat and meat, so it has carbs.'],
+['Tea without sugar','1 cup','Go easy on the milk.'],
+['Sweets, rasgulla, payesh, semai','Best avoided','Only a very small amount on special days, if your doctor allows.'],
+['Sugar, jaggery, honey','Avoid','Jaggery and honey raise sugar too.'],
+['Soft drinks, fruit juice, sharbat','Avoid','Liquid sugar, it raises sugar very fast.'],
+['Paratha, biryani, fried snacks','Eat little','Refined flour and oil raise both sugar and weight.'],
+['Pitha (puli, bhapa, chitoi, patishapta)','Avoid; 1 piece on special days','Made with rice flour, jaggery or sugar.'],
+['Jilapi, borhani, lassi, sweet yoghurt','Avoid','Soaked in sugar syrup, raises sugar fast.'],
+['Iftar items: piyaju, beguni, potato chop, halwa','Very little, 1 piece if your doctor allows','Fried and made with flour or gram flour.'],
+['Singara, samosa, fuchka, chotpoti','Eat little','High in oil and refined flour.'],
+['Noodles, cake, chocolate, ice cream','Avoid','Sugar and refined flour.'],
+['Naru, moa, flattened rice with yoghurt and jaggery','Avoid','High in jaggery or sugar.'],
+['Ghee, dalda, butter, extra oil','Very little','Raises the risk of heart disease.']
+];
+function fillFood(){
+ var q=(document.getElementById('fq')||{value:''}).value.trim().toLowerCase(),h='';
+ FOODS.forEach(function(f,i){
+  var e=FOODS_EN[i]||[f[0],f[2],f[3]];
+  var nm=EN()?e[0]:f[0],po=EN()?e[1]:f[2],ti=EN()?e[2]:f[3];
+  if(q&&(f[0]+' '+e[0]).toLowerCase().indexOf(q)<0)return;
+  h+='<div class="f"><span class="dot" style="background:'+CC[f[1]]+';margin-top:9px;flex:none"></span><div><b>'+nm+'</b><div>'+po+'</div><div class="small">'+ti+'</div></div></div>';
+ });
+ document.getElementById('fl').innerHTML=h||'<div class="small">'+T('কিছু পাওয়া যায়নি।','Nothing found.')+'</div>';
+}
+
+/* ===== v2.2: footer + install help ===== */
+function footer(){var y=new Date().getFullYear();var yr=y>2026?bn(2026)+'–'+bn(y):bn(2026);return '<div class="small" style="text-align:center;padding:14px 4px">© '+yr+' '+T('সুগার সাথী। সর্বস্বত্ব সংরক্ষিত।','Sugar Sathi. All rights reserved.')+'</div>';}
+function installCard(){
+ var h='<div class="card"><h2>📲 '+T('হোম স্ক্রিনে যোগ করুন','Add to home screen')+'</h2><div class="small">'+T('অ্যাপের মতো এক ট্যাপে খুলতে:','Open it like an app with one tap:')+'</div>';
+ if(S.ip)h+='<button class="p big" style="margin:10px 0" onclick="doInstall()">'+T('ইনস্টল করুন','Install')+'</button>';
+ h+='<div class="f">'+T('অ্যান্ড্রয়েড (Chrome): ডানে ওপরে তিন ডট মেনু, তারপর "Add to Home screen" বা "Install app"।','Android (Chrome): three-dot menu at the top right, then "Add to Home screen" or "Install app".')+'</div><div class="f">'+T('আইফোন (Safari): নিচে শেয়ার বাটন, তারপর "Add to Home Screen"।','iPhone (Safari): tap Share at the bottom, then "Add to Home Screen".')+'</div></div>';
+ return h;
+}
+function doInstall(){if(!S.ip)return;S.ip.prompt();S.ip=null;R();}
+window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();S.ip=e;if(S.tab==='set')R();});
+window.addEventListener('appinstalled',function(){S.ip=null;});
+
+/* ===== v2.3: custom reminders ===== */
+var PRE=[['💊','ওষুধ','Medicine'],['💉','ইনসুলিন','Insulin'],['🩸','সুগার মাপা','Check sugar'],['🚶','হাঁটা','Walk'],['🍚','লাল চালের ভাত','Red rice'],['🫓','রুটি','Roti'],['🥣','ওটস','Oats'],['🥗','সালাদ','Salad'],['🥬','শাক-সবজি','Vegetables'],['🍲','স্যুপ','Soup'],['🍘','মুড়ি','Puffed rice'],['🍎','ফল','Fruit']];
+function pickPre(i){var p=PRE[i];document.getElementById('rl').value=p[0]+' '+(EN()?p[2]:p[1]);}
+function rtm(t){var p=t.split(':'),h=+p[0];return bn(h%12||12)+':'+bn(p[1])+' '+(EN()?(h<12?'AM':'PM'):(h<12?'সকাল':'বিকাল'));}
+function addRem(){
+ var l=document.getElementById('rl').value.trim().slice(0,60),t=document.getElementById('rt').value,r=document.getElementById('rr').value;
+ if(!l||!t)return;
+ S.set.rem=S.set.rem||[];if(S.set.rem.length>=20)return;
+ S.set.rem.push({l:l,t:t,r:r});S.set.rem.sort(function(a,b){return a.t<b.t?-1:1;});save();R();
+}
+function delRem(i){S.set.rem.splice(i,1);save();R();}
+function nextDT(t){var p=t.split(':'),d=new Date();d.setHours(+p[0],+p[1],0,0);if(d<new Date())d.setDate(d.getDate()+1);return d;}
+function icsD(d){var z=function(n){return String(n).padStart(2,'0');};return d.getFullYear()+z(d.getMonth()+1)+z(d.getDate())+'T'+z(d.getHours())+z(d.getMinutes())+'00';}
+function calLink(i){
+ var m=S.set.rem[i],s=nextDT(m.t),e=new Date(s.getTime()+5*60000);
+ var u='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(m.l)+'&dates='+icsD(s)+'/'+icsD(e)+(m.r==='d'?'&recur=RRULE:FREQ=DAILY':'')+'&details='+encodeURIComponent('Sugar Sathi');
+ window.open(u,'_blank');
+}
+function dlIcs(){
+ var st=new Date().toISOString().replace(/[-:]/g,'').split('.')[0]+'Z';
+ var L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Sugar Sathi//EN'];
+ (S.set.rem||[]).forEach(function(m,i){
+  var s=nextDT(m.t),e=new Date(s.getTime()+5*60000),x=m.l.replace(/[,;\\]/g,' ');
+  L.push('BEGIN:VEVENT','UID:ss-'+i+'-'+Date.now()+'@sugarsathi','DTSTAMP:'+st,'DTSTART:'+icsD(s),'DTEND:'+icsD(e),'SUMMARY:'+x);
+  if(m.r==='d')L.push('RRULE:FREQ=DAILY');
+  L.push('BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+x,'TRIGGER:PT0M','END:VALARM','END:VEVENT');
+ });
+ L.push('END:VCALENDAR');
+ var b=new Blob([L.join('\r\n')],{type:'text/calendar'}),a=document.createElement('a');
+ a.href=URL.createObjectURL(b);a.download='sugar-sathi-reminders.ics';document.body.appendChild(a);a.click();a.remove();
+}
+function remCard(){
+ var rs=S.set.rem||[];
+ var h='<div class="card"><h2>⏰ '+T('রিমাইন্ডার','Reminders')+'</h2><div class="small">'+T('যা ইচ্ছা লিখুন: ওষুধ, ইনসুলিন, হাঁটা বা খাবার। ফোনের ক্যালেন্ডারে যোগ করলে অ্যাপ বন্ধ থাকলেও ফোন সময়মতো জানাবে।','Write anything: medicine, insulin, a walk or a meal. Add it to your phone’s calendar and the phone will alert you on time, even when this app is closed.')+'</div><div class="row" style="margin:8px 0">';
+ PRE.forEach(function(p,i){h+='<button style="padding:8px 12px;min-height:44px;font-size:16px" onclick="pickPre('+i+')">'+p[0]+' '+(EN()?p[2]:p[1])+'</button>';});
+ h+='</div><input id="rl" maxlength="60" placeholder="'+T('কী করতে হবে? (নিজে লিখতে পারেন)','What to do? (write your own)')+'"><label>'+T('সময়','Time')+'</label><div class="row" style="margin:4px 0">'+TP.map(function(p,i){return '<button style="padding:8px 12px;min-height:44px;font-size:16px" onclick="pickTime('+i+')">'+T(p[0],p[1])+' '+rtm(p[2])+'</button>';}).join('')+'</div><input id="rt" type="time" value="08:00"><label>'+T('কতবার','Repeat')+'</label><select id="rr"><option value="d">'+T('প্রতিদিন','Every day')+'</option><option value="o">'+T('একবার','Once')+'</option></select><button class="p big" style="margin-top:10px" onclick="addRem()">'+T('রিমাইন্ডার যোগ করুন','Add reminder')+'</button>';
+ rs.forEach(function(m,i){h+='<div class="f" style="align-items:center"><div style="flex:1"><b>'+esc(m.l)+'</b><div class="small">'+rtm(m.t)+' · '+(m.r==='d'?T('প্রতিদিন','Every day'):T('একবার','Once'))+'</div></div><button style="min-height:44px;padding:6px 10px" onclick="calLink('+i+')">📅</button><button style="min-height:44px;padding:6px 10px" onclick="delRem('+i+')">✕</button></div>';});
+ if(rs.length)h+='<button class="big" style="margin-top:10px" onclick="dlIcs()">📥 '+T('সব রিমাইন্ডার ক্যালেন্ডার ফাইলে','All reminders as a calendar file')+'</button><div class="small">'+T('📅 চাপলে একটা রিমাইন্ডার ফোনের ক্যালেন্ডারে যোগ হবে।','Tap 📅 to add one reminder to your calendar.')+'</div>';
+ return h+'</div>';
+}
+
+/* ===== v2.4: voice input + share ===== */
+var NW={'শূন্য':0,'এক':1,'দুই':2,'দুটি':2,'তিন':3,'চার':4,'পাঁচ':5,'ছয়':6,'সাত':7,'আট':8,'নয়':9,'দশ':10,'এগারো':11,'বারো':12,'তেরো':13,'চৌদ্দ':14,'পনেরো':15,'ষোলো':16,'সতেরো':17,'আঠারো':18,'উনিশ':19,'বিশ':20,'ত্রিশ':30,'চল্লিশ':40,'পঞ্চাশ':50,'ষাট':60,'সত্তর':70,'আশি':80,'নব্বই':90,
+'zero':0,'one':1,'two':2,'three':3,'four':4,'five':5,'six':6,'seven':7,'eight':8,'nine':9,'ten':10,'eleven':11,'twelve':12,'thirteen':13,'fourteen':14,'fifteen':15,'sixteen':16,'seventeen':17,'eighteen':18,'nineteen':19,'twenty':20,'thirty':30,'forty':40,'fifty':50,'sixty':60,'seventy':70,'eighty':80,'ninety':90};
+function spokenNum(s){
+ s=String(s).replace(/[০-৯]/g,function(d){return '০১২৩৪৫৬৭৮৯'.indexOf(d);}).toLowerCase().replace(/,/g,'');
+ var m=s.match(/\d+(\.\d+)?/);if(m)return parseFloat(m[0]);
+ var t=s.split(/\s+/),cur=0,dec=null,seen=false,half=0;
+ for(var i=0;i<t.length;i++){
+  var w=t[i];
+  if(/^(দশমিক|point|dot|ডট)$/.test(w)){dec='';continue;}
+  var h=w.match(/^(.+?)(শো|শ)$/);
+  if(NW[w]!==undefined){if(dec!==null)dec+=NW[w];else cur+=NW[w];seen=true;}
+  else if(h&&NW[h[1]]!==undefined){cur+=NW[h[1]]*100;seen=true;}
+  else if(w==='hundred'||w==='শো'||w==='শ'){cur=(cur||1)*100;seen=true;}
+  else if(w==='সাড়ে'){half=0.5;}
+ }
+ if(!seen)return NaN;
+ return parseFloat((cur+half)+(dec?'.'+dec:''));
+}
+function vmShow(id,t){var e=document.getElementById('vm_'+id);if(e)e.textContent=t;}
+function voice(id,lang,mode){
+ var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+ if(!SR){vmShow(id,T('এই ব্রাউজারে ভয়েস চলে না। অ্যান্ড্রয়েডে Chrome ব্যবহার করুন।','Voice input does not work in this browser. Use Chrome on Android.'));return;}
+ var r=new SR();r.lang=lang;r.interimResults=false;r.maxAlternatives=1;
+ vmShow(id,T('🎤 শুনছি… এখন বলুন','🎤 Listening… speak now'));
+ r.onresult=function(e){
+  var txt=e.results[0][0].transcript,el=document.getElementById(id);
+  if(mode==='num'){
+   var n=spokenNum(txt);
+   if(isNaN(n))vmShow(id,T('বুঝতে পারিনি। শুনেছি: ','Could not understand. Heard: ')+txt);
+   else{el.value=n;vmShow(id,T('শুনেছি: ','Heard: ')+txt+' → '+n+T('। ঠিক হলে "সংরক্ষণ" চাপুন।','. If correct, tap Save.'));}
+  }else{el.value=(el.value?el.value+' ':'')+txt;vmShow(id,T('লেখা হয়েছে।','Done.'));}
+ };
+ r.onerror=function(e){vmShow(id,vErr(e.error));};
+ try{r.start();}catch(x){}
+}
+function shareText(t){
+ if(navigator.share){navigator.share({text:t}).catch(function(){});}
+ else{window.open('https://wa.me/?text='+encodeURIComponent(t),'_blank');}
+}
+function shReport(){shareText(report());}
+function shSos(){
+ var p=S.set.phone||'',n=S.set.note||'';
+ var last=S.readings.slice().sort(function(a,b){return b.t-a.t;})[0];
+ shareText(T('জরুরি তথ্য (সুগার সাথী)','Emergency info (Sugar Sathi)')+'\n'+T('ডাক্তারের নম্বর: ','Doctor’s number: ')+(p||'—')+(last?'\n'+T('শেষ সুগার: ','Last sugar: ')+fmt(last.v)+' '+ul()+' ('+fd(last.t)+', '+tm(last.t)+')':'')+(n?'\n'+T('ডাক্তারের নির্দেশ: ','Doctor’s instructions: ')+n:'')+'\n'+T('জরুরি সেবা: ৯৯৯','Emergency service: 999'));
+}
+function shBtn(){return '<button class="big" style="margin:8px 0" onclick="shSos()">📤 '+T('জরুরি তথ্য শেয়ার করুন (ডাক্তারের নম্বরসহ)','Share emergency info (with doctor’s number)')+'</button>';}
+
+/* ===== v2.5: doctors (3 numbers, 11 digits), share options, reminder times, voice help ===== */
+(function(){if(typeof document!=='undefined'&&document.head){var st=document.createElement('style');st.textContent='.ab{display:inline-block;text-decoration:none;color:#fff;font-weight:700;border-radius:12px;padding:12px 14px;min-height:48px}details summary{cursor:pointer}';document.head.appendChild(st);}})();
+(function(){
+ var L='একুশ বাইশ তেইশ চব্বিশ পঁচিশ ছাব্বিশ সাতাশ আটাশ ঊনত্রিশ ত্রিশ একত্রিশ বত্রিশ তেত্রিশ চৌত্রিশ পঁয়ত্রিশ ছত্রিশ সাঁইত্রিশ আটত্রিশ ঊনচল্লিশ চল্লিশ একচল্লিশ বিয়াল্লিশ তেতাল্লিশ চুয়াল্লিশ পঁয়তাল্লিশ ছেচল্লিশ সাতচল্লিশ আটচল্লিশ ঊনপঞ্চাশ পঞ্চাশ একান্ন বাহান্ন তিপ্পান্ন চুয়ান্ন পঞ্চান্ন ছাপ্পান্ন সাতান্ন আটান্ন ঊনষাট ষাট একষট্টি বাষট্টি তেষট্টি চৌষট্টি পঁয়ষট্টি ছেষট্টি সাতষট্টি আটষট্টি ঊনসত্তর সত্তর একাত্তর বাহাত্তর তিয়াত্তর চুয়াত্তর পঁচাত্তর ছিয়াত্তর সাতাত্তর আটাত্তর ঊনআশি আশি একাশি বিরাশি তিরাশি চুরাশি পঁচাশি ছিয়াশি সাতাশি আটাশি ঊননব্বই নব্বই একানব্বই বিরানব্বই তিরানব্বই চুরানব্বই পঁচানব্বই ছিয়ানব্বই সাতানব্বই আটানব্বই নিরানব্বই'.split(' ');
+ L.forEach(function(w,i){NW[w]=21+i;});
+ NW['উনত্রিশ']=29;NW['উনচল্লিশ']=39;NW['উনপঞ্চাশ']=49;NW['উনষাট']=59;NW['উনসত্তর']=69;NW['উনআশি']=79;NW['উননব্বই']=89;
+})();
+function vErr(c){
+ if(c==='not-allowed'||c==='service-not-allowed')return T('মাইক্রোফোনের অনুমতি নেই। নিচে "ভয়েস সাহায্য" দেখুন।','Microphone permission is off. See "Voice help" below.');
+ if(c==='no-speech')return T('কিছু শোনা যায়নি। আবার চেষ্টা করুন।','Nothing heard. Try again.');
+ if(c==='network')return T('ইন্টারনেট দরকার।','Internet is needed.');
+ return T('ভয়েস কাজ করেনি (','Voice failed (')+c+')';
+}
+function voiceHelp(){
+ return '<details style="margin-top:8px"><summary class="small">ℹ️ ভয়েস সাহায্য / Voice help</summary><div class="small" style="margin-top:6px"><b>বাংলা:</b><br>১. Chrome-এ সাইট খুলুন (Claude অ্যাপের ভেতরে মাইক চলে না)।<br>২. 🎤 চাপলে মাইক্রোফোনের অনুমতি চাইবে, <b>Allow / অনুমতি দিন</b> চাপুন।<br>৩. না এলে বা আগে Block করে থাকলে: ঠিকানার বারে 🔒 চাপুন, তারপর Permissions, Microphone, Allow।<br>৪. তাতেও না হলে: ফোনের Settings, Apps, Chrome, Permissions, Microphone, "Allow only while using the app"।<br>৫. ইন্টারনেট চালু রাখুন। 🎤 বাংলা চেপে বলুন: "ছয় দশমিক পাঁচ"। 🎤 English চেপে বলুন: "six point five"।<br><br><b>English:</b><br>1. Open the site in Chrome (the mic does not work inside the Claude app).<br>2. Tap 🎤; when asked to use the microphone, tap <b>Allow</b>.<br>3. If blocked: tap the 🔒 icon in the address bar, then Permissions, Microphone, Allow.<br>4. Still not working: phone Settings, Apps, Chrome, Permissions, Microphone, "Allow only while using the app".<br>5. Keep the internet on. Tap 🎤 English and say: "six point five".</div></details>';
+}
+var TP=[['সকাল','Morning','08:00'],['দুপুর','Noon','13:00'],['বিকাল','Afternoon','16:00'],['সন্ধ্যা','Evening','19:00'],['রাত','Night','21:00']];
+function pickTime(i){document.getElementById('rt').value=TP[i][2];}
+
+function bnToEn(s){return String(s).replace(/[০-৯]/g,function(d){return '০১২৩৪৫৬৭৮৯'.indexOf(d);});}
+function docs(){
+ if(!S.set.docs){S.set.docs=[];if(S.set.phone&&/^\d{11}$/.test(S.set.phone))S.set.docs.push({n:'',p:S.set.phone});}
+ return S.set.docs;
+}
+function addDoc(){
+ var n=document.getElementById('dn').value.trim().slice(0,30),p=bnToEn(document.getElementById('dp').value).replace(/[\s-]/g,''),m=document.getElementById('dm'),ds=docs();
+ if(!/^\d{11}$/.test(p)){m.textContent=T('নম্বর ঠিক ১১ ডিজিটের হতে হবে (যেমন 01XXXXXXXXX)।','The number must be exactly 11 digits (e.g. 01XXXXXXXXX).');return;}
+ if(ds.length>=3){m.textContent=T('সর্বোচ্চ ৩টা নম্বর রাখা যায়।','You can save up to 3 numbers.');return;}
+ if(ds.some(function(d){return d.p===p;})){m.textContent=T('এই নম্বর আগেই আছে।','This number is already saved.');return;}
+ ds.push({n:n,p:p});save();R();
+}
+function delDoc(i){docs().splice(i,1);save();R();}
+function docCard(){
+ var ds=docs();
+ var h='<div class="card"><h2>👨‍⚕️ '+T('ডাক্তারের নম্বর (সর্বোচ্চ ৩টা)','Doctor’s numbers (up to 3)')+'</h2>';
+ ds.forEach(function(d,i){
+  var rp=encodeURIComponent(report());
+  h+='<div class="f" style="display:block"><div style="display:flex;align-items:center"><div style="flex:1"><b>'+(d.n?esc(d.n):T('ডাক্তার ','Doctor ')+bn(i+1))+'</b><div class="small">'+bn(d.p)+'</div></div><button style="min-height:40px;padding:6px 12px" onclick="delDoc('+i+')">✕</button></div><div class="row" style="margin-top:8px"><a class="ab" style="background:var(--pri)" href="tel:'+d.p+'">📞 '+T('কল','Call')+'</a><a class="ab" style="background:#1f8f43" href="https://wa.me/88'+d.p+'?text='+rp+'" target="_blank" rel="noopener">💬 '+T('রিপোর্ট পাঠান','Send report')+'</a><a class="ab" style="background:#4a6572" href="sms:'+d.p+'?body='+rp+'">✉️ SMS</a></div></div>';
+ });
+ if(ds.length<3)h+='<input id="dn" maxlength="30" placeholder="'+T('নাম (ঐচ্ছিক), যেমন: ডা. রহমান','Name (optional), e.g. Dr. Rahman')+'" style="margin-top:8px"><input id="dp" type="tel" inputmode="numeric" maxlength="11" placeholder="01XXXXXXXXX" style="margin-top:8px"><div class="small" id="dm"></div><button class="p big" style="margin-top:8px" onclick="addDoc()">'+T('নম্বর যোগ করুন','Add number')+'</button><div class="small">'+T('নম্বর ঠিক ১১ ডিজিটের হতে হবে।','The number must be exactly 11 digits.')+'</div>';
+ else h+='<div class="small">'+T('৩টা নম্বর সেভ আছে। নতুন দিতে আগে একটা মুছুন।','3 numbers saved. Remove one to add another.')+'</div>';
+ return h+'</div>';
+}
+function vSos2(){
+ var h=EN()?vSosEn():vSos();
+ var re=/<div class="card"><h2>👨[\s\S]*?<\/div>/;
+ return re.test(h)?h.replace(re,docCard()):h;
+}
+function sosText(){
+ var ds=docs(),n=S.set.note||'',last=S.readings.slice().sort(function(a,b){return b.t-a.t;})[0];
+ return T('জরুরি তথ্য (সুগার সাথী)','Emergency info (Sugar Sathi)')+'\n'+(ds.length?ds.map(function(d,i){return (d.n||T('ডাক্তার ','Doctor ')+(i+1))+': '+d.p;}).join('\n'):T('ডাক্তারের নম্বর: —','Doctor’s number: —'))+(last?'\n'+T('শেষ সুগার: ','Last sugar: ')+fmt(last.v)+' '+ul()+' ('+fd(last.t)+', '+tm(last.t)+')':'')+(n?'\n'+T('ডাক্তারের নির্দেশ: ','Doctor’s instructions: ')+n:'')+'\n'+T('জরুরি সেবা: ৯৯৯','Emergency service: 999');
+}
+function sharePanel(k){
+ return '<div class="card"><div class="small">'+T('পাঠানোর মাধ্যম বেছে নিন:','Choose how to send:')+'</div><div class="row" style="margin-top:8px"><button onclick="shDo(\''+k+'\',\'n\')">📤 '+T('শেয়ার মেনু','Share menu')+'</button><button onclick="shDo(\''+k+'\',\'w\')">💬 WhatsApp</button><button onclick="shDo(\''+k+'\',\'s\')">✉️ SMS</button><button onclick="shDo(\''+k+'\',\'m\')">📧 Email</button><button onclick="shDo(\''+k+'\',\'c\')">📋 '+T('কপি','Copy')+'</button></div><div class="small" id="shm_'+k+'"></div></div>';
+}
+function shBtn(){return sharePanel('s');}
+function shMsg(k,t){var e=document.getElementById('shm_'+k);if(e)e.textContent=t;}
+function shDo(k,how){
+ var t=k==='r'?report():sosText(),e=encodeURIComponent(t);
+ if(how==='n'){if(navigator.share){navigator.share({text:t}).catch(function(){});}else shMsg(k,T('এই ব্রাউজারে শেয়ার মেনু নেই। অন্য বাটন বা কপি ব্যবহার করুন।','No share menu here. Use another button or Copy.'));return;}
+ if(how==='w'){var u='https://wa.me/?text='+e,w=window.open(u,'_blank');if(!w)location.href=u;return;}
+ if(how==='s'){location.href='sms:?body='+e;return;}
+ if(how==='m'){location.href='mailto:?subject='+encodeURIComponent('Sugar Sathi')+'&body='+e;return;}
+ if(how==='c'){
+  var ok=false;
+  try{if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t);ok=true;}}catch(x){}
+  if(!ok){var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{ok=document.execCommand('copy');}catch(x){}ta.remove();}
+  shMsg(k,ok?T('কপি হয়েছে।','Copied.'):T('কপি হয়নি, লেখাটা চেপে ধরে কপি করুন।','Copy failed. Press and hold the text to copy.'));
+ }
+}
+
+R();
+</script>
+</body>
+</html>
